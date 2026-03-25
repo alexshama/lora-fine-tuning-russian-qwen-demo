@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+
+# Модели и данные
+models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+lora_model/
+fine_tuning/*_lora/
+fine_tuning/*_lora_cpu/
+fine_tuning/tmp_cpu_test/
+fine_tuning/**/checkpoint-*/
+fine_tuning/**/logs/
+*.jsonl
+
+# Логи и кэш
+logs/
+*.log
+.cache/
+.huggingface/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Временные файлы
+*.tmp
+*.temp
